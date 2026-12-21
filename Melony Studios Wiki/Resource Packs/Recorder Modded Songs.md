@@ -9,13 +9,13 @@ The data pack is always enabled by default, both on new and existing worlds.
 >
 > — `pack.mcmeta` description.
 
-|                       |                                                                                                                   |
-| --------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Pack maker(s)**     | [isabellawoods](https://github.com/isabellawoods)                                                                 |
-| **Edition(s)**        | *Java Edition*                                                                                                    |
-| **Size (standalone)** | <li>**\[1.21.1]** 9.6kB (resources), 65.1kB (data);</li> <li>**\[26.1.2]** 6.9kB (resources), 45.6kB (data).</li> |
-| **Added by**          | *Stancements*                                                                                                     |
-| **Pack version**      | <li>**\[1.21.1]** `34` (resources), `48` (data);</li> <li>**\[26.1.2]**  `84.0` (resources), `101.1` (data).</li> |
+|                       |                                                                                                                        |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Pack maker(s)**     | [isabellawoods](https://github.com/isabellawoods)                                                                      |
+| **Edition(s)**        | *Java Edition*                                                                                                         |
+| **Size (standalone)** | <li>**\[1.21.1]** 1.05 MB (resources), 62.3 kB (data);</li> <li>**\[26.1.2]** 803 kB (resources), 49.1 kB (data).</li> |
+| **Added by**          | *Stancements*                                                                                                          |
+| **Pack version**      | <li>**\[1.21.1]** `34` (resources), `48` (data);</li> <li>**\[26.1.2]**  `84.0` (resources), `101.1` (data).</li>      |
 
 ## Songs
 All jukebox songs added by this data pack are included in the `#stancements:ambient_music` jukebox song tag.
@@ -85,8 +85,6 @@ All songs that are ==highlighted== represent *recorded disc styles*, and not juk
 
 ### Enderscape
 > [**Modrinth**](https://modrinth.com/mod/enderscape) - **Bandcamp** (Release) - [**Bandcamp**](https://lunarbunten.bandcamp.com/album/enderscape-beta) (Beta) - **YouTube Music**
-
-This list is based off of the [NeoForge `1.0.9`](https://modrinth.com/mod/enderscape/version/K3Vz3uXn) build, which does not include "Prélude" or "Mystique".
 
 #### [*Enderscape*](https://lunarbunten.bandcamp.com/album/enderscape-2)
 > Watch on [**YouTube Music**](https://music.youtube.com/playlist?list=PL8FoJcakzSXpqahJ6-MHelV7bpflmoaM4) as well.
@@ -318,6 +316,10 @@ All songs in this album are included in the `#minecraft:album/chaos_cubed` jukeb
 - **5.** "fingerspit — Nightly" (`minecraft:game/nightly`);
 - **6.** "fingerspit — ==Bounce==" (`minecraft:bounce`) — \#ECF390 **//** Label `14`.
 
+#### \[26.1] [*Flurry*](https://music.youtube.com/watch?v=AbH_X9gLyKo) / 26.4
+- **1.** "Hyper Potions — ==Flurry==" (`minecraft:flurry`) — \#7CA5F4 **//** Label `7`.
+
+
 ### \[26.1] Wayfinder
 > [**Modrinth**](https://modrinth.com/mod/wayfinder)
 
@@ -334,6 +336,7 @@ All songs in this album are included in the `#minecraft:album/chaos_cubed` jukeb
 | [5.0.0-beta.2](/Stancements/Changelogs/Changelog%205.0.0-beta.2.md) | <li>**\[26.1]** Added back support for *Enderscape* and *Nature's Spirit*.</li> <li>**\[26.1]** Added recorded song styles for the following mods: *Enderscape*, *Rediscovered* and *The Conjurer*.</li> <li>"Menoch — Sycamore Heights" now has the correct ID: `m2-sycamore_heights` (was previously `m2-sycamore_height`).</li> <li>"Moserao — Rivers of Honey" now has the correct ID: `rivers_of_honey_moserao_stereo` (was previously missing the `_stereo` part).</li>                                                                                                                                                               |
 | [5.0.0-beta.3](/Stancements/Changelogs/Changelog%205.0.0-beta.3.md) | <li>Added support for **\[1.21]** *Pastel* and **\[26.1]** *The Farlanders*.</li> <li>Added recorded song styles for the following mods: **\[26.1]** *Dungeons Plus*, **\[1.21]** *From The Caves*, **\[1.21]** *Halcyon*, **\[1.21]** *Pastel* and **\[1.21]** *The Broken Script*.</li> <li>**\[1.21]** Added support for *Enderscape* `2.0` (added "Mystique" and "Prélude").</li>                                                                                                                                                                                                                                                       |
 | [5.0.0-beta.4](/Stancements/Changelogs/Changelog%205.0.0-beta.4.md) | <li>**\[1.21]** Jukebox songs for *Pastel* now work properly.</li> <li>**\[26.1]** Added a recorded disc style for "Hyper Potions — Flurry".</li> <li>**\[26.1]** Added "Nightfall", from *The Farlanders*, to the `#stancements:ambient_music` jukebox song tag.</li>                                                                                                                                                                                                                                                                                                                                                                      |
+| [5.0.0-beta.5](/Stancements/Changelogs/Changelog%205.0.0-beta.5.md) | <li>**\[1.21]** Added albums for the following mods: *Create: Aeronautics*, *The Aether* and *Vanilla Backport*.</li> <li>**\[26.1]** Added albums for the following mods: *Biomes O'Plenty*, *Enderscape*, *Nature's Spirit*, *Rediscovered*, *The Aether II* and *Vanilla Backport* (placeholders).</li>                                                                                                                                                                                                                                                                                                                                  |
 
 ## Gallery
 > <div style="text-align: center;">

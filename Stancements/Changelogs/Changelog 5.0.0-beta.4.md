@@ -2,9 +2,12 @@
 
 <h1 style="text-align: center;">- Stancements 5.0.0 Beta 4 -</h1>
 
-> **Written On:** 16-11-26 - **Last Updated:** 18-11-26 - **Download**: [`1.21.1`](https://github.com/isabellawoods/Stancements/releases/download/5.0.0-beta.4/stancements-neoforge-5.0.0-beta.4+1.21.1.jar) | [`26.1.2`](https://github.com/isabellawoods/Stancements/releases/download/5.0.0-beta.4%2B26.1.2/stancements-neoforge-5.0.0-beta.4+26.1.2.jar)
+> **Written On:** 16-11-26 - **Last Updated:** 20-12-26 - **Download**: [`1.21.1`](https://github.com/isabellawoods/Stancements/releases/download/5.0.0-beta.4/stancements-neoforge-5.0.0-beta.4+1.21.1.jar) | [`26.1.2`](https://github.com/isabellawoods/Stancements/releases/download/5.0.0-beta.4%2B26.1.2/stancements-neoforge-5.0.0-beta.4+26.1.2.jar)
 
 **5.0.0 Beta 4** (stylized as **5.0.0-beta.4** in the `.jar` file) is a minor update of *Stancements* released on November 15, 2026 on 1.21.1[^1], and on November 18, 2026 on 26.1.2[^2]. It adds the music remixer (with no functionality), makes shattered discs obtainable from dungeons, and adds a dependency on [*Renderslice API*](https://github.com/isabellawoods/Renderslice) on 1.21.
+
+> [!WARNING] Known issues
+> - **\[1.21 Only] \[Fixed in `5.0.0-beta.5`]** Music remixers occlude the block placed behind them.
 
 ## Additions
 ### Blocks
